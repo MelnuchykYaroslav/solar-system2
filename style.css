@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b0d17;
+    color: #e0e6ed;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: #15192b;
+    border-bottom: 1px solid #2a314d;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    color: #ffd166;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: #e0e6ed;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #ffd166;
+}
+
+.intro {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #161b33, #0f1324);
+    border-radius: 12px;
+    margin: 30px 0;
+    border: 1px solid #2a314d;
+}
+
+.intro h2 {
+    color: #ffd166;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #b8c2cc;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.planets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #15192b;
+    border: 1px solid #2a314d;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 209, 102, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #000;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #252d4a;
+    color: #ffd166;
+    font-size: 0.8rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.card-body p:last-child {
+    font-size: 0.95rem;
+    color: #b8c2cc;
+}
+
+.footer {
+    background-color: #15192b;
+    border-top: 1px solid #2a314d;
+    text-align: center;
+    padding: 20px 0;
+    color: #8892b0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+    .planets-grid {
+        grid-template-columns: repeat(2, 1fr);     }
+}
+
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .planets-grid {
+        grid-template-columns: 1fr;     }
+
+    .intro h2 {
+        font-size: 1.5rem;
+    }
+}
